@@ -1,8 +1,8 @@
 # Polar Night Rotation
 
-[![make.fun](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
-[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Hasanrdp/u-gentle-badger-68-polar-night-sol-c2a96242/rank.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
-[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Hasanrdp/u-gentle-badger-68-polar-night-sol-c2a96242/reward.svg)](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
+[![make.fun](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242)
+[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Hasanrdp/u-gentle-badger-68-polar-night-sol-c2a96242/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242)
+[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Hasanrdp/u-gentle-badger-68-polar-night-sol-c2a96242/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242)
 
 Entry for the make.fun bounty **Polar Night SOL Hourly Sprint**
 (`u-gentle-badger-68-polar-night-sol-c2a96242`): a paper-trading bot on the
